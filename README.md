@@ -1,1 +1,1 @@
-my discord: @.eskalith
+my discord: @lithuanium
